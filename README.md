@@ -1,5 +1,13 @@
 # dbt-claude
 
+Background:
+
+- [Claude Code isn't going to replace data engineers (yet)](https://rmoff.net/2026/03/11/claude-code-isnt-going-to-replace-data-engineers-yet/) -- results and analysis
+- [Claude Code in action with dbt](https://rmoff.net/2026/03/11/claude-code-in-action-with-dbt/) -- watching Claude work
+- [Evaluating Claude's dbt Skills: Building an Eval from Scratch](https://rmoff.net/2026/03/13/evaluating-claudes-dbt-skills-building-an-eval-from-scratch/) -- designing and building the eval (for which this repo is the code)
+
+---
+
 Can an AI coding agent build a production-quality dbt pipeline from scratch? This repo is a reproducible eval harness to find out.
 
 It gives [Claude Code](https://docs.anthropic.com/en/docs/claude-code) an empty directory, a prompt pointing at the [UK Environment Agency flood monitoring API](https://environment.data.gov.uk/flood-monitoring/doc/reference), and bash access inside a Docker container. Claude must set up an entire dbt project from scratch -- explore the API, build models, run `dbt build`, fix errors, iterate -- with no human intervention.
@@ -206,14 +214,6 @@ dbt-claude/
 ```
 
 ## Background
-
-### This eval harness
-
-- [Evaluating Claude's dbt Skills: Building an Eval from Scratch](https://rmoff.net/2026/03/13/evaluating-claudes-dbt-skills-building-an-eval-from-scratch/) -- designing and building the eval
-- [Claude Code isn't going to replace data engineers (yet)](https://rmoff.net/2026/03/11/claude-code-isnt-going-to-replace-data-engineers-yet/) -- results and analysis
-- [Claude Code in action with dbt](https://rmoff.net/2026/03/11/claude-code-in-action-with-dbt/) -- watching Claude work
-
-### The reference dbt pipeline
 
 This eval is grounded in a hand-built dbt pipeline using the same data:
 
