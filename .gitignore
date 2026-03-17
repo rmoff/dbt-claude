@@ -1,0 +1,6 @@
+runs/
+sessions-index.json
+claude-sessions
+node_modules/
+.venv/
+*.duckdb
